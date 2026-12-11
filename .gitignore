@@ -1,0 +1,38 @@
+# Gradle, Kotlin and Android build output
+.gradle/
+.kotlin/
+build/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+
+# Local SDK configuration and signing credentials
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# IDE and Android Studio output
+.idea/
+.vscode/
+*.iml
+/captures/
+*.hprof
+
+# Local coding agent configuration
+/.agents/
+/.claude/
+/.codex/
+/.cursor/
+/.gemini/
+/.opencode/
+/.qwen/
+/.windsurf/
+/.zcode/
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
